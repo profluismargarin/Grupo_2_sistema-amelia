@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Sistema Amelia</title>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+
+<div class="auth-bg">
+    <div class="auth-card">
+
+        <div class="auth-logo">
+            <div class="auth-logo-icon">A</div>
+            <span class="auth-logo-text">Sistema Amelia</span>
+        </div>
+
+        <h2>Iniciar sesión</h2>
+        <p class="auth-subtitle">Bienvenido de vuelta</p>
+
+        <form id="loginForm" novalidate>
+
+            <div class="form-group">
+                <label class="form-label" for="emailInput">Correo electrónico</label>
+                <input class="form-control" type="email" id="emailInput"
+                       name="email" placeholder="correo@ejemplo.com" autocomplete="email">
+                <span id="emailError" class="error-msg"></span>
+            </div>
+
+            <div class="form-group">
+                <label class="form-label" for="passwordInput">Contraseña</label>
+                <input class="form-control" type="password" id="passwordInput"
+                       name="password" placeholder="Tu contraseña" autocomplete="current-password">
+                <span id="passwordError" class="error-msg"></span>
+            </div>
+
+            <button class="btn-primary" type="submit" id="submitBtn">Entrar al Sistema</button>
+
+            <div id="generalMessage"></div>
+        </form>
+
+        <p class="auth-link">
+            ¿No tienes cuenta? <a href="registro.html">Regístrate</a>
+        </p>
+    </div>
+</div>
+
+<script src="../js/login.js"></script>
+</body>
+</html>
